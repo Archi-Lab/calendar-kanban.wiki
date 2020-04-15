@@ -25,9 +25,9 @@ Die Anforderungen sind nach funktionalen Bereichen gegliedert.
 1. Das System **muss** es dem [User](../wiki/Glossar#user) ermöglichen, einen existierenden [Task](../wiki/Glossar#task) zu löschen. 
 
 1. Das System **muss** die [Tasks](../wiki/Glossar#task) in allen [Columns](../wiki/Glossar#column) außer "Done" nach folgender Reihenfolge sortieren: 
-    1. Anzahl Tage bis Due Date, 
-    2. [Size](../wiki/Glossar#size), 
-    3. [Topic](../wiki/Glossar#topic), alphabetisch
+    1. Anzahl Tage bis Due Date ("dringendste" zuerst), 
+    2. dann [Size](../wiki/Glossar#size) (größte zuerst), 
+    3. dann [Topic](../wiki/Glossar#topic), alphabetisch
 
 
 1. Das System **muss** die [Tasks](../wiki/Glossar#task) in der "Done"-[Column](../wiki/Glossar#column) nach Zeitpunkt der Fertigstellung sortieren (jüngste Fertigstellung ganz oben).
