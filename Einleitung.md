@@ -1,1 +1,1 @@
-Text
+CalendarKanban ist ein Kanban-basiertes Task-Planning-Tool für die persönliche Zeitplanung. Es wird im Rahmen eines Praxisprojekts mit geplanter anschließender Bachelor-Arbeit im ArchiLab entwickelt.
