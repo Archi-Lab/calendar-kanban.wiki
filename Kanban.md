@@ -5,6 +5,7 @@ Mit Hilfe des Kanbanboard soll es den Anwendern auch möglich sein, ein besseren
 
 Nachstehend ein Beispiel für ein Kanbanboard:
 ![KanbanBoard.png](https://www.it-agile.de/fileadmin/images/KanbanBoard.png)
+##### Bildquelle:https://www.it-agile.de/wissen/einstieg-und-ueberblick/kanban/
 Die eingekreisten Zahlen repräsentieren das Limit der WIP. Man erkennt das derzeit alle Stationen ihr Limit erreicht haben und somit keine weiteren Aufgaben angefangen werden können. Erst mit fertigstellung der Aufgaben können neue angenommen werden.
 
 ##### Quellen
