@@ -1,6 +1,7 @@
 In diesem Abschnitt geht es um die Umsetzung der einzelnen Anforderungen. Auf die technische Umsetzung wird jedoch im Abschnitt [Technik](Technik) eingegangen.<br>
 _Alle genutzten Screenshots sind Vorabversionen_
 
+### 1XX Anforderungen
 Wenn man sich die Anforderungen 100 bis 109 anschaut, macht es am meisten Sinn, diese Funktionen möglichst auf ein Maske unterzubringen. Das liegt daran, dass es alles Funktionen sind, die der Nutzer möglichst schnell Grifbereit haben möchte, ohne sich durch einige Masken durchklicken zu müssen. Daher ergibt sich folgende Maske:
 
 ![Hauptseite.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/Hauptseite.png)
@@ -23,3 +24,11 @@ Abschließend bleibt noch der "Logout"-Button.
 Der Nutzer kann durch einen doppelklick auf die Task das Formular mit den ausgefüllten Daten öffnen und sie somit bequem bearbeiten.
 
 ![HauptseiteGeladen.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteGeladen.png)
+
+
+### 300 Anforderung
+Durch die Anforgerung 300 muss der Nutzer sich vor der Nutzung authentifizieren. Daher ist eine Login-Maske von nöten.
+In dieser Maske findet der Nutzer die intuitiven Felder "Nutzername" und "Passwort", welche er befüllen kann. Außerdem findet sich ein kurzer Wilkommenssatz.
+
+![Login.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/Login.png)
+
