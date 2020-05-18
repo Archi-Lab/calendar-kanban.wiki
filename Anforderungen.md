@@ -61,7 +61,7 @@ Die Anforderungen sind nach funktionalen Bereichen gegliedert.
 
 400. Das System **muss** es dem [User](../wiki/Glossar#user) ermöglichen, für die "Current Week" und die "Next Week" jeweils die [Blocked Hours](../wiki/Glossar#blocked-hours) für jeden Tag anzugeben, die nicht für die Bearbeitung von [Tasks](../wiki/Glossar#task) zur Verfügung stehen.
 
-1. Das System **muss** für jede [Column](../wiki/Glossar#column) (außer "Done" und "Nearly Done") berechnen und anzeigen, ob die [Tasks](../wiki/Glossar#task) in dieser Spalte zu schaffen sind. Das Ergebnis muss sowohl numerisch wie auch per Warnfarbe (z.B. rot für überplant) dargestellt werden. Dafür zieht das System folgende Daten hinzu: 
+1. Das System **muss** für jede [Column](../wiki/Glossar#column) (außer "Done", "Nearly Done" und "Later") berechnen und anzeigen, ob die [Tasks](../wiki/Glossar#task) in dieser Spalte zu schaffen sind. Das Ergebnis muss sowohl numerisch wie auch per Warnfarbe (z.B. rot für überplant) dargestellt werden. Dafür zieht das System folgende Daten hinzu: 
    * die Länge des Arbeitstags aus den [Settings](../wiki/Glossar#settings),
    * abzüglich der [Blocked Hours](../wiki/Glossar#blocked-hours),
    * abzüglich des [Distraction Factors](../wiki/Glossar#distraction-factor),
