@@ -60,7 +60,9 @@ Aus den Anforderungen die sich auf das Administrieren des Systems fokusieren, ha
 
 Über diese Maske kann der Admin bequem einen Nutzer anlegen bzw. bearbeiten. Das Bearbeiten eines Nutzers funktioniert wie das Bearbeiten eines Tasks. Ein doppelklick auf einen Nutzer und es öffnet sich ebenfalls ein Formular an der rechten Seite des Bildschirms. 
 ![changeUser.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/changeUser.PNG)
+
 Über "Nutzer anlegen" gelangt der Admin auch in dieses Formular.
+
 ![createUser.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/createUser.PNG)
 Um ein Export für einen Nutzer durchzuführen, besitzer jeder Nutzereintrag einen eigenen Knopf. Das gleiche gillt für den Löschen-Button.<br>
 Wenn der Admin den Löschen-Button betätigt ist folgendes Popup zu sehen.
