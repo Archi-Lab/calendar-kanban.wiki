@@ -17,7 +17,6 @@ Die Sortierung kann durch die Box daneben eingestellt werden. Sie kann Alphabeti
 
 Die Mehrfachauswahl bietet dem Nutzer die möglichkeit, mehrere Tasks auf einmal zu verschieben. Diese muss expeziet angeschaltet werden. Außerdem kann der Nutzer einstellen, ob er ereldigte Tasks in der "Done"-Spalte anzeigen möchte.
 
-Der Export-Button erstellt einen Abzug der derzeitigen Tasks die sich noch im System befinden. "Alte Task löschen" löscht alle erledigten Tasks aus dem System, die länger als vier Monate als erledigt gekennzeichnet sind.
 
 Abschließend bleibt noch der "Logout"-Button.
 
@@ -26,15 +25,27 @@ Der Nutzer kann durch einen doppelklick auf die Task das Formular mit den ausgef
 ![HauptseiteGeladen.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteGeladen.png)
 
 ### 2XX & 4XX
-Alle Anforderungen die sich auf den Bereich von Einstellungen und nicht auf das direkte Interagieren von Task beziehen, befinden sich in der unteren Maske.
-![Settings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/Settings.png)
-Dort kann der Nutzer einfach seinen "Distraction Factor" angeben und die Zahl für die <n>-Weeks-Spalte eintragen. Außerdem kann bequem über die Schaltflöche "Neue Kategorie" eine neue Kategorie für Tasks erstellt werden. Nach betätigung dieses Buttons wird ein Formular, genau wie auf der Hauptseite, am rechten Bildschirmrand geöffnet. Dort kann dann eingestellt werden, wie die Kategorie heißt und welche Farbe sie zugeordnet bekommt. Soll eine Kategeorie gelöscht oder bearbeitet werden, finden sich in der dafür vorgesehen Tabelle die Schaltflächen.
+Alle Anforderungen die sich auf den Bereich von Einstellungen und nicht auf das direkte Interagieren von Task beziehen, befinden sich in den nachfolgenden Masken.
 
-Über diese Maske werden ebenfalls die Arbeitsstunden für die einzelnen Tage festgelegt. Initialisiert werden diese mit 8h pro Tag, außer am Wochenende. Ebenfalls wird hier eingestellt, welche Zeitkategorie, wie viel Zeit zugeordnet bekommt.
+An erster Stelle sind die Einstellungen über die Kategorien die der Nutzer verwalten kann.
+![CategorySettings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/CategorysSetting.png)
+Der Nutzer kann bequem über die Schaltfläche "New category" eine neue Kategorie für Tasks erstellen. Nach betätigung dieses Buttons wird ein Formular, genau wie auf der Hauptseite, am rechten Bildschirmrand geöffnet. Dort kann dann eingestellt werden, wie die Kategorie heißt und welche Farbe sie zugeordnet bekommt. Soll eine Kategeorie gelöscht oder bearbeitet werden, finden sich in der dafür vorgesehen Tabelle die Schaltflächen. Wenn der Nutzer eine Kategorie löscht, erscheint folgendes Popup, welches ihn darauf hinweißt, dass alle Tasks dieser Kagtegorie mit gelöscht werden.
+![CategorySettingsDelete.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteCategoryPopup.PNG)
 
-_Abschnitt für Blocked Hours und Kalender Verknüpfung_
+Als zweiter Abschnitt sind die "Other settings". Dort kann der Nutzer einfach seinen "Distraction Factor" angeben und die Zahl für die <n>-Weeks-Spalte eintragen.![OtherSettings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/OtherSettings.png) Außerdem kann der Anwender in diesem Bereich alte Tasks löschen und einen Export seiner Daten vornhemen. Wenn der Nutzer seine alten Tasks löschen möchte erscheint folgendes Fenster.
+![deleteOldTaskPopup.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteOldTaskPopup.PNG) 
+Hier kann der Nutzer ein Datum eintragen. Alle Tasks die älter als das gewählte Datum ist, werden gelöscht.
 
-Alle Änderungen die in dieser Maske durchgeführt werden, werden automatisch gespeichert. Somit muss der Nutzer nicht automatisch auf einen "Speicher"-Knopf drücken.
+Im darauf folgenden Bereich "Size settings" werden die einzelnen "Sizes" konfiguriert. Als Einheit können Minuten,Stunden oder Tage eingestellt werden. Tage werden als acht Stunden behandelt. 
+![SizeSettings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/SizeSettings.png) 
+
+Im Bereich "Worktime" wird die Arbeitszeit für die einzelnen Tage hinterlegt. Initial befüllt werden diese Tage mit je acht Stunden. Außgenommen Samstag und Sonntag. Des weiteren kann der Nutzer "Daily blocked hour" bestimmen. Diese werden dann von der Arbeitszeit abgezogen.
+![WorktimeSettings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/WorktimeSettings.png) 
+
+Als letztes ist der Abschnitt "Google Calendar", in welchem der Nutzer seinen Google-Account mit der Anwendung verknüpfen kann. Die Checkbox gibt auskunft darüber, ob der Nutzer mit seinem Google-Account verbunden ist. Außerdem bekommt der Anwender noch angezeigt, wie viele Events für ihn relevant sind, also wie viele Events Zeit in anspruch nehmen. Abgezogen werden nur Events die als "Beschäftigt" im Google Calendar eingetragen sind.
+![GoogleSettings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/GoogleSettings.png) 
+
+Alle Änderungen die in den einzelnen Abschnitten durchgeführt werden, werden automatisch gespeichert. Somit muss der Nutzer nicht automatisch auf einen "Speicher"-Knopf drücken.
 
 ### 300 Anforderung
 Durch die Anforgerung 300 und 302 muss der Nutzer sich vor der Nutzung authentifizieren. Daher ist eine Login-Maske von nöten.
