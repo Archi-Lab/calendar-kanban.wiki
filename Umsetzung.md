@@ -58,8 +58,14 @@ In dieser Maske findet der Nutzer die intuitiven Felder "Nutzername" und "Passwo
 Aus den Anforderungen die sich auf das Administrieren des Systems fokusieren, hat sich folgende Maske ergeben
 ![[admin.png]](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/Admin.png)
 
-
-Über diese Maske kann der Admin bequem einen Nutzer anlegen bzw. bearbeiten. Das Bearbeiten eines Nutzers funktioniert wie das Bearbeiten eines Tasks. Ein doppelklick auf einen Nutzer und es öffnet sich ebenfalls ein Formular an der rechten Seite des Bildschirms. Über "Nutzer anlegen" gelangt der Admin auch in dieses Formular.<br>
+Über diese Maske kann der Admin bequem einen Nutzer anlegen bzw. bearbeiten. Das Bearbeiten eines Nutzers funktioniert wie das Bearbeiten eines Tasks. Ein doppelklick auf einen Nutzer und es öffnet sich ebenfalls ein Formular an der rechten Seite des Bildschirms. 
+![[changeUser.png]](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/changeUser.png)
+Über "Nutzer anlegen" gelangt der Admin auch in dieses Formular.
+![[createUser.png]](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/createUser.png)
 Um ein Export für einen Nutzer durchzuführen, besitzer jeder Nutzereintrag einen eigenen Knopf. Das gleiche gillt für den Löschen-Button.<br>
+Wenn der Admin den Löschen-Button betätigt ist folgendes Popup zu sehen.
+![[deleteUser.png]](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteUser.png)
 _Mit der Suchleiste kann der Admin nach einen bestimmten Nutzernamen suchen._
-Der Admin hat ebenfalls die Möglichkeit, alle Tasks die älter als vier Monate und erledigt sind zu Löschen.
+Der Admin hat ebenfalls die Möglichkeit, alle Tasks die älter als ein ausgewähltes Datum sind und ebenfalls erledigt sind zu Löschen.
+![deleteOldTaskPopup.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteOldTaskPopup.PNG) 
+
