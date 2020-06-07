@@ -84,4 +84,5 @@ Der Admin hat ebenfalls die Möglichkeit, alle Tasks die älter als ein ausgewä
 <img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteOldTaskPopup.PNG" alt="drawing" height="150"/>
 
 Die letzte Funktion dieser Maske ist das importieren von Daten. Hier hat der Admin die Möglichkeit eine Datei hochzuladen und festzulegen, an welchen User diese Daten gebunden werden. An dieser Stelle öffnet sich folgendes Popup.
+
 <img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/importAdmin.PNG" alt="drawing" height="150"/>
