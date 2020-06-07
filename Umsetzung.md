@@ -15,7 +15,7 @@ Die Mehrfachauswahl bietet dem Nutzer die möglichkeit, mehrere Tasks auf einmal
 
 Der "+ Task"-Button dient dazu einen neuen Task anzulegen. Betätigt der Nutzer diesen, erscheint folgendes Formular:
 
-<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteNeu.png" alt="drawing" height="100"/>
+<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteNeu.png" alt="drawing" height="500"/>
 Alternativ kann der Nutzer auch die Tastenkombination ALT+N nutzen.
 
 Im formular kann der Nutzer dann die entsprechenden Daten eintragen und somit seinen neuen Task definieren. Wenn alle Daten eingetragen sind, kann der Nutzer den Task speichern (alternativ: ALT+S). In den einzelnen Spalten wird der Titel angezeigt. Ist ein Titel länger, so wird dieser mit ... abgeschnitten.
