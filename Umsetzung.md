@@ -76,12 +76,12 @@ Aus den Anforderungen die sich auf das Administrieren des Systems fokusieren, ha
 
 Um ein Export für einen Nutzer durchzuführen, besitzer jeder Nutzereintrag einen eigenen Knopf. Das gleiche gillt für den Löschen-Button.<br>
 Wenn der Admin den Löschen-Button betätigt ist folgendes Popup zu sehen.
-![[deleteUser.png]](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteUser.PNG)
+<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteUser.PNG" alt="drawing" height="400"/>
 
 _Mit der Suchleiste kann der Admin nach einen bestimmten Nutzernamen suchen._
 Der Admin hat ebenfalls die Möglichkeit, alle Tasks die älter als ein ausgewähltes Datum sind und ebenfalls erledigt sind zu Löschen.
-
-![deleteOldTaskPopup.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteOldTaskPopup.PNG) 
+ 
+<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteOldTaskPopup.PNG" alt="drawing" height="400"/>
 
 Die letzte Funktion dieser Maske ist das importieren von Daten. Hier hat der Admin die Möglichkeit eine Datei hochzuladen und festzulegen, an welchen User diese Daten gebunden werden. An dieser Stelle öffnet sich folgendes Popup.
-![importAdmin.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/importAdmin.PNG) 
+<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/importAdmin.PNG" alt="drawing" height="400"/>
