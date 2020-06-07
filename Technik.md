@@ -8,7 +8,7 @@ Beim Frontend wurde sich für das Webframework Vaadin entschieden. Genutzt wurde
 Entschieden wurde sich für Vaadin, da es sich um ein freies Webframework handelt, welches untder der Apache-Lizen 2.0 läuft.
 Ein weitere entscheidender Punkt ist die persönliche Erfahrung welche ins Projekt mitgebracht worden ist. Vaadin zeichnet sich außerdem dadurch aus, dass der Quellcode komplett in Java geschrieben wird. Vaadin verwaltet die kompeloierung zu HTML,CSS und Skript selber. Dies hat den großen Vorteil, dass das gesamte Projekt in Java geschrieben werden kann. Würde man sich beispielweise für das Webframework Angular entscheiden, so müsste man sowohl das CSS, HMTL und Skript seperat programmieren und wie in diesem Fall das Backend in Java.<br>Trotzdem wurden einige wenige Styleentscheidungen direkt in ein CSS festgelegt und importiert.
 
-_Bild eines Beispiels_
+![vaadin.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/VaadinBtnExample.png)
 
 ### Backend
 Als Backend wurde Spring Boot verwendet, welches ebendfalls auf Java basiert. Spring zeichnet sich dadurch aus, das es einen schnellen und einfachen Start ermöglicht. Ebenfalls ist es durch Spring einfacher einen Server mit einer Datebank lokal laufen zu lassen. Hierduch muss nicht extra noch eine Datenbank-Software auf dem Host laufen. Außerdem ermöglich es auch die Simple verwendung von Vaadin und benötigt auch hier kein seperaten Webapplikationsever.<br>
