@@ -42,6 +42,9 @@ Als zweiter Abschnitt sind die "Other settings". Dort kann der Nutzer einfach se
 
 Hier kann der Nutzer ein Datum eintragen. Alle Tasks die älter als das gewählte Datum ist, werden gelöscht.
 
+Die "Column settings" kann der Nutzer einstellen, wie groß die einzelnen Tasks in den Spalten gezeichnet werden. Als Anhaltspunkt werden einige größen angegeben. Initial werden diese Werte mit 74(px) eingestellt.
+![ColumSettings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/ColumnSettings.PNG)
+
 Im darauf folgenden Bereich "Size settings" werden die einzelnen "Sizes" konfiguriert. Als Einheit können Minuten,Stunden oder Tage eingestellt werden. Tage werden als acht Stunden behandelt. Die Farbe der Sizes entspricht den Randfarben, die auf der Hauptseite an den Tasks zu finden sind.
 ![SizeSettings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/SizeSettings.png) 
 
