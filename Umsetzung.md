@@ -17,13 +17,17 @@ Der "+ Task"-Button dient dazu einen neuen Task anzulegen. Betätigt der Nutzer 
 
 ![HauptseiteNeu.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteNeu.png)
 
-Im formular kann der Nutzer dann die entsprechenden Daten eintragen und somit seinen neuen Task definieren. In den Spalten wird immer nur der Titel der Task angezeigt.
+Alternativ kann der Nutzer auch die Tastenkombination ALT+N nutzen.
+
+Im formular kann der Nutzer dann die entsprechenden Daten eintragen und somit seinen neuen Task definieren. Wenn alle Daten eingetragen sind, kann der Nutzer den Task speichern (alternativ: ALT+S). In den einzelnen Spalten wird der Titel angezeigt. Ist ein Titel länger, so wird dieser mit ... abgeschnitten.
 
 Abschließend bleibt noch der "Logout"-Button.
 
-Der Nutzer kann durch einen doppelklick auf die Task das Formular mit den ausgefüllten Daten öffnen und sie somit bequem bearbeiten.
+Der Nutzer kann durch einen doppelklick auf die Task das Formular mit den ausgefüllten Daten öffnen und sie somit bequem bearbeiten. An dieser Stelle kann der Nutzer auch einen Task löschen. Dies kann mit der dafür vorgesehenen Schaltfläche als auch mit der Tastenkombination ALT+D durchgeführt werden.
 
 ![HauptseiteGeladen.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteGeladen.png)
+
+Bei der Darstellung der Tasks werden diese in den Farben der dazugehörigen Kategorie dargestellt. Außerdem befindet sich am linken Rand ein Balken, welcher asukunft darüber gibt, um welche Size es sich handelt. Die Farben der Size sind festgelegt und gelten für alle Nutzer gleich. Wenn eine Deadline angegeben ist, erscheint wenige Tage vor dieser eine Glocke neben dem Titel. Sobald der Task über der Deadline ist, erscheint ein Dreieck mit einem Ausrufezeichen.
 
 ### 2XX & 4XX
 Alle Anforderungen die sich auf den Bereich von Einstellungen und nicht auf das direkte Interagieren von Task beziehen, befinden sich in den nachfolgenden Masken.
