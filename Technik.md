@@ -10,6 +10,8 @@ Ein weitere entscheidender Punkt ist die persönliche Erfahrung welche ins Proje
 
 ![vaadin.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/VaadinBtnExample.png)
 
+Im Bild zu sehen ist eine Erstellung eines einfachen Button-Elements. Diesem wird ein Icon zugeordnet, welche Vaadin bereitstellt. Ebenfalls geben wir dem Button noch einen sogenannten "ClassName" was nichts anderes als ein CSS-Klassenname ist. Außderdem fügen wir dem Button noch eine Klick-Funktion hinzu. Es gibt auch die möglichkeit dem Button gewissen Styleanpassungen über Klassenmethoden zuzuordnen. Beispielsweise kann mit **settingsBtn.setWidth("10px")** dem Button eine Breite von 10 Pixeln zugeteilt werden
+
 ### Backend
 Als Backend wurde Spring Boot verwendet, welches ebendfalls auf Java basiert. Spring zeichnet sich dadurch aus, das es einen schnellen und einfachen Start ermöglicht. Ebenfalls ist es durch Spring einfacher einen Server mit einer Datebank lokal laufen zu lassen. Hierduch muss nicht extra noch eine Datenbank-Software auf dem Host laufen. Außerdem ermöglich es auch die Simple verwendung von Vaadin und benötigt auch hier kein seperaten Webapplikationsever.<br>
 Bei der Datenbankverwaltung wurde sich für eine File-Datenbank entschieden, weil sich bei einem Multiuser-betrieb sonst zu viele Daten ansammeln könnten und somit der Arbeitsspeicher, bei der Wahl einer Memory-Datenbank, voll laufen würde.
