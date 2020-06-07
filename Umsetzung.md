@@ -15,7 +15,7 @@ Die Mehrfachauswahl bietet dem Nutzer die möglichkeit, mehrere Tasks auf einmal
 
 Der "+ Task"-Button dient dazu einen neuen Task anzulegen. Betätigt der Nutzer diesen, erscheint folgendes Formular:
 
-<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteNeu.png" alt="drawing" height="500"/>
+<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteNeu.png" alt="drawing" height="450"/>
 
 Alternativ kann der Nutzer auch die Tastenkombination ALT+N nutzen.
 
@@ -25,7 +25,7 @@ Abschließend bleibt noch der "Logout"-Button.
 
 Der Nutzer kann durch einen doppelklick auf die Task das Formular mit den ausgefüllten Daten öffnen und sie somit bequem bearbeiten. An dieser Stelle kann der Nutzer auch einen Task löschen. Dies kann mit der dafür vorgesehenen Schaltfläche als auch mit der Tastenkombination ALT+D durchgeführt werden.
 
-![HauptseiteGeladen.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteGeladen.png)
+<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/HauptseiteGeladen.png" alt="drawing" height="450"/>
 
 Bei der Darstellung der Tasks werden diese in den Farben der dazugehörigen Kategorie dargestellt. Außerdem befindet sich am linken Rand ein Balken, welcher asukunft darüber gibt, um welche Size es sich handelt. Die Farben der Size sind festgelegt und gelten für alle Nutzer gleich. Wenn eine Deadline angegeben ist, erscheint wenige Tage vor dieser eine Glocke neben dem Titel. Sobald der Task über der Deadline ist, erscheint ein Dreieck mit einem Ausrufezeichen.
 
@@ -65,11 +65,11 @@ Aus den Anforderungen die sich auf das Administrieren des Systems fokusieren, ha
 ![admin.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/Admin.png)
 
 Über diese Maske kann der Admin bequem einen Nutzer anlegen bzw. bearbeiten. Das Bearbeiten eines Nutzers funktioniert wie das Bearbeiten eines Tasks. Ein doppelklick auf einen Nutzer und es öffnet sich ebenfalls ein Formular an der rechten Seite des Bildschirms. 
-<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/changeUser.PNG" alt="drawing" height="500"/>
+<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/changeUser.PNG" alt="drawing" height="400"/>
 
 Über "Nutzer anlegen" gelangt der Admin ebenfalls in diese Formular. Bis auf das Right-Feld sind alle weiteren Felder leer.
 
-<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/createUser.PNG" alt="drawing" height="500"/>
+<img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/createUser.PNG" alt="drawing" height="400"/>
 
 Um ein Export für einen Nutzer durchzuführen, besitzer jeder Nutzereintrag einen eigenen Knopf. Das gleiche gillt für den Löschen-Button.<br>
 Wenn der Admin den Löschen-Button betätigt ist folgendes Popup zu sehen.
