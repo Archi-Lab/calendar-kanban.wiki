@@ -35,9 +35,11 @@ Alle Anforderungen die sich auf den Bereich von Einstellungen und nicht auf das 
 An erster Stelle sind die Einstellungen über die Kategorien die der Nutzer verwalten kann.
 ![CategorySettings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/CategorysSetting.png)
 Der Nutzer kann bequem über die Schaltfläche "New category" eine neue Kategorie für Tasks erstellen. Nach betätigung dieses Buttons wird ein Formular, genau wie auf der Hauptseite, am rechten Bildschirmrand geöffnet. Dort kann eingestellt werden, wie die Kategorie heißt und welche Farbe sie zugeordnet bekommt. Soll eine Kategeorie gelöscht oder bearbeitet werden, finden sich in der dafür vorgesehen Tabelle die Schaltflächen. Wenn der Nutzer eine Kategorie löscht, erscheint folgendes Popup, welches ihn darauf hinweißt, dass alle Tasks dieser Kagtegorie mit gelöscht werden.
+
 <img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteCategoryPopup.PNG" alt="drawing" height="150"/>
 
 Als zweiter Abschnitt sind die "Other settings". Dort kann der Nutzer einfach seinen "Distraction Factor" angeben und die Zahl für die n-Weeks-Spalte eintragen.![OtherSettings.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/OtherSettings.png) Außerdem kann der Anwender in diesem Bereich alte Tasks löschen und einen Export seiner Daten als auch Import von Daren vornhemen. Wenn der Nutzer seine alten Tasks löschen möchte erscheint folgendes Fenster.
+
 <img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteOldTaskPopup.PNG" alt="drawing" height="150"/>
 
 Hier kann der Nutzer ein Datum eintragen. Alle Tasks die älter als das gewählte Datum ist, werden gelöscht.
