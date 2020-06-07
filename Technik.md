@@ -17,3 +17,5 @@ Als Backend wurde Spring Boot verwendet, welches ebendfalls auf Java basiert. Sp
 Bei der Datenbankverwaltung wurde sich für eine File-Datenbank entschieden, weil sich bei einem Multiuser-betrieb sonst zu viele Daten ansammeln könnten und somit der Arbeitsspeicher, bei der Wahl einer Memory-Datenbank, voll laufen würde.
 
 ### Systemarchitektur
+Bei der Systemarchitektur wurde sich am MVC-Model orientiert. Jede Maske besteht aus einer View welche ein zugeschnittenes ViewInterface beinhaltet. Die View hat einen zugeordneten Controller. Der Controller besitzt aber nicht den direkten Zugang zu Klasse sondern zu dem Interface, welches der View implementiert ist. Der COntroller übernimmt die Logische abfolge von tätigkeiten die durchgeführt werden müssen, bei einer bestimmten Aktion (Schaltfläche wurde geklickt). 
+Die View selber ist somit nur für die Darstellung von Daten zuständig. Ausnahmen sind jedoch die Forms, welche ebenfalls die Logik beinhalten. Diese sind aber überschaubar und beinhalten nur wenig Code (<200 lines). Die Models sind in diesem fall alle Entitäten die genutzt werden.
