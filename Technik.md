@@ -11,4 +11,7 @@ Ein weitere entscheidender Punkt ist die persönliche Erfahrung welche ins Proje
 _Bild eines Beispiels_
 
 ### Backend
+Als Backend wurde Spring Boot verwendet, welches ebendfalls auf Java basiert. Spring zeichnet sich dadurch aus, das es einen schnellen und einfachen Start ermöglicht. Ebenfalls ist es durch Spring einfacher einen Server mit einer Datebank lokal laufen zu lassen. Hierduch muss nicht extra noch eine Datenbank-Software auf dem Host laufen. Außerdem ermöglich es auch die Simple verwendung von Vaadin und benötigt auch hier kein seperaten Webapplikationsever.<br>
+Bei der Datenbankverwaltung wurde sich für eine File-Datenbank entschieden, weil sich bei einem Multiuser-betrieb sonst zu viele Daten ansammeln könnten und somit der Arbeitsspeicher, bei der Wahl einer Memory-Datenbank, voll laufen würde.
+
 ### Systemarchitektur
