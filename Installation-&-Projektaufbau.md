@@ -36,4 +36,4 @@ Der rest des Package besteht aus weiteren Packages. Nachstehend eine Auflistung 
 **view** : Hier befinden sich alle Views die der Nutzer besuchen kann. Ebenfalls enthalten sind View-Interfaces. Die Interfaces enden auf "View" und die dazu gehörigen Implementierungen enden auf "Impl". Außnahme hierbei ist die Klasse "LoginScreen". Die Views selber können auf die zugewiesenen Controller direkt zugreifen. Umgekehrt greifen die Controller nur auf die Interfaces zu.
 
 
-
+CSS-Sytle welcher nicht über Java direkt gesetzt wird, wird mit hilfe des style.css im "frontend"-Ordner eingefügt. Sobald das System das erste mal gestartet wurde, wird ein "db"-Ordner erstellt, in welchem die File-Datenbank abgelegt wird. Ähnliches gilt für den Ordern "Tokens", sobald der erste Nutzer sich mit seinem GoogleCalendar verknüpft.<br> Im resourceornder befinden sich noch zwei wichtige Dateien. Zum einen die application.properties, in der alle Einstellungen zur File-Datenbank hinterlegt wird und die "credentials.json". Diese ist die Zulassung zum GoogleCalendar.
