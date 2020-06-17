@@ -80,7 +80,6 @@ Um ein Export für einen Nutzer durchzuführen, besitzer jeder Nutzereintrag ein
 Wenn der Admin den Löschen-Button betätigt ist folgendes Popup zu sehen.
 <img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteUser.PNG" alt="drawing" height="150"/>
 
-_Mit der Suchleiste kann der Admin nach einen bestimmten Nutzernamen suchen._
 Der Admin hat ebenfalls die Möglichkeit, alle Tasks die älter als ein ausgewähltes Datum sind und ebenfalls erledigt sind zu Löschen.
  
 <img src="https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/deleteOldTaskPopup.PNG" alt="drawing" height="150"/>
