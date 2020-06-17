@@ -16,7 +16,7 @@ Bei der Datenbankverwaltung wurde sich für eine File-Datenbank entschieden, wei
 
 Seit Spring 4.3 ist es möglich eine Konstruktor-Injection durchzuführen. Dies ist jedoch nur möglich bei Klassen, in denen sich nur ein einziger Konsturkor befindet. Bei allen GUI-Views ist dies der Fall, daher befinden sich an den Variablen nicht die @Autowired-Anotation sondern der entsprechende Parameter im Konsturktor.
 
-_Beispielbild_
+![inject.png](https://github.com/Archi-Lab/calendar-kanban/blob/develop/imgWiki/RepoInject.PNG)
 
 ### Systemarchitektur
 Bei der Systemarchitektur wurde sich am MVC-Model orientiert. Jede Maske besteht aus einer View welche ein zugeschnittenes ViewInterface beinhaltet. Die View hat einen zugeordneten Controller. Der Controller besitzt aber nicht den direkten Zugang zu Klasse sondern zu dem Interface, welches der View implementiert ist. Der COntroller übernimmt die Logische abfolge von tätigkeiten die durchgeführt werden müssen, bei einer bestimmten Aktion (Schaltfläche wurde geklickt). 
