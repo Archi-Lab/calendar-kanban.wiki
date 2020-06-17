@@ -1,8 +1,6 @@
 In diesem Abschnitt wird die teschnische Umsetzung erläutert. Es wird zwischen Frontend(GUI) und Backend unterschieden.
 Auf beides wird nachstehend seperat eingegangen.
 
-_SOON_
-
 ### Frontend
 Beim Frontend wurde sich für das Webframework Vaadin entschieden. Genutzt wurde die Version 14 die derzeit(11.4.20) die aktuellste Version ist.<br>
 Entschieden wurde sich für Vaadin, da es sich um ein freies Webframework handelt, welches untder der Apache-Lizen 2.0 läuft.
