@@ -16,6 +16,10 @@ Im Bild zu sehen ist eine Erstellung eines einfachen Button-Elements. Diesem wir
 Als Backend wurde Spring Boot verwendet, welches ebendfalls auf Java basiert. Spring zeichnet sich dadurch aus, das es einen schnellen und einfachen Start ermöglicht. Ebenfalls ist es durch Spring einfacher einen Server mit einer Datebank lokal laufen zu lassen. Hierduch muss nicht extra noch eine Datenbank-Software auf dem Host laufen. Außerdem ermöglich es auch die Simple verwendung von Vaadin und benötigt auch hier kein seperaten Webapplikationsever.<br>
 Bei der Datenbankverwaltung wurde sich für eine File-Datenbank entschieden, weil sich bei einem Multiuser-betrieb sonst zu viele Daten ansammeln könnten und somit der Arbeitsspeicher, bei der Wahl einer Memory-Datenbank, voll laufen würde.
 
+Seit Spring 4.3 ist es möglich eine Konstruktor-Injection durchzuführen. Dies ist jedoch nur möglich bei Klassen, in denen sich nur ein einziger Konsturkor befindet. Bei allen GUI-Views ist dies der Fall, daher befinden sich an den Variablen nicht die @Autowired-Anotation sondern der entsprechende Parameter im Konsturktor.
+
+_Beispielbild_
+
 ### Systemarchitektur
 Bei der Systemarchitektur wurde sich am MVC-Model orientiert. Jede Maske besteht aus einer View welche ein zugeschnittenes ViewInterface beinhaltet. Die View hat einen zugeordneten Controller. Der Controller besitzt aber nicht den direkten Zugang zu Klasse sondern zu dem Interface, welches der View implementiert ist. Der COntroller übernimmt die Logische abfolge von tätigkeiten die durchgeführt werden müssen, bei einer bestimmten Aktion (Schaltfläche wurde geklickt). 
 Die View selber ist somit nur für die Darstellung von Daten zuständig. Ausnahmen sind jedoch die Forms, welche ebenfalls die Logik beinhalten. Diese sind aber überschaubar und beinhalten nur wenig Code (<200 lines). Die Models sind in diesem fall alle Entitäten die genutzt werden.
