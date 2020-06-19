@@ -8,7 +8,7 @@ Als IDEA empfehle Ich persönlich die Verwendung von Intellij, da diese auch gen
 
 Sobald Sie das Projekt geclont habe, kann dieses als Maven-Projekt in der gewünschten IDEA geöffnet werden. Zunächst sollte ein Clean&Install durchgeführt werden, damit alle nötigen Abhängigkeiten geladen werden können. Im Projekt befindet sich die Klasse "ApllicationStart", welche SpringBoot startet und die Datenbank inital mit zwei Usern (test und admin) erstellt. Der erste Start kann etwas länger dauern, da zunächst die Node.js-Module geladen werden müssen.
 
-Sobald die Meldung "Gestartet" im Log zu finden ist, kann die Application über die Browser-URL "http://localhost:8080/Termin" erreicht werden. Man wird jedoch erst umgeleitet auf die Login-Seite. Was in den einzelnen Masken getan werden kann, finden Sie im Abschnitt "Umsetzung".
+Sobald die Meldung "Gestartet" im Log zu finden ist, kann die Application über die Browser-URL "http://localhost:8080/Termin" erreicht werden. Man wird jedoch erst umgeleitet auf die Login-Seite. Was in den einzelnen Masken getan werden kann, finden Sie im Abschnitt [Umsetzung](Umsetzung).
 
 ### Projektaufbau
 
