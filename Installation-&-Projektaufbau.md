@@ -17,7 +17,7 @@ Das Projekt wird in drei Packages aufgeteilt. Zum einen wäre dort das "xmlexpor
 Als zweites Package gibt es "authentication". Hier befindet sich alles zum Login-Prozess und die Klasse, welche den User der Session bereitstellt. Als einzige Außnahme ist der "LoginScreen". Dieser befindet sich im dritten und letzten Package. Dem "canban"-Package.
 
 Das "canban"-Package ist das Herzstück des ganzen Projektes. Hier befindet sich auch die "ApplicationStart"-Klasse. Die Klassen "KanbanCalendarInitListener" ist dafür zustänig, zu prüfen ob der User bereits angemeldet ist. Woher das Programm weiß, das diese Klasse aufgerufen werden muss, ist die "com.vaadin.flow.server.VaadinServiceInitListener"-Datei im META-INF/services zuständig. Vaadin übeprüft ob es diese Datei gibt und handelt dem entsprechend.<br>
-Der rest des Package besteht aus weiteren Packages. Nachstehend eine Auflistung dieser und was dort zu finden ist.
+Der Rest des Package besteht aus weiteren Packages. Nachstehend eine Auflistung dieser und was dort zu finden ist.
 
 **component** : Hier befinden sich GUI-Komponenten, welche Vaadin selber nicht anbietet.
 
