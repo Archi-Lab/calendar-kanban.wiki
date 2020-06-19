@@ -21,15 +21,15 @@ Der Rest des Package besteht aus weiteren Packages. Nachstehend eine Auflistung 
 
 **component** : Hier befinden sich GUI-Komponenten, welche Vaadin selber nicht anbietet.
 
-**controller** : In diesem Bereich sind die Controller zu den Hauptviews zu finden. Zum leichteren Zuordnen ist die Bennenung eines Controllers wie folgt <<viewname>>Controller.
+**controller** : In diesem Bereich sind die Controller zu den Hauptviews zu finden. Zum leichteren Zuordnen ist die Bennenung eines Controllers wie folgt _viewname_Controller.
 
 **entity** : Enitäten die das Projekt nutzt, befinden sich im diesem Package.
 
-**form** : In "Form" sind alle Formulare zu finden, welche der User nutzt, um die Daten einzutragen. Als Bennenung gilt hier <enität>Form
+**form** : In "Form" sind alle Formulare zu finden, welche der User nutzt, um die Daten einzutragen. Als Bennenung gilt hier _enität_Form
 
 **google** : Alle Klassen, die zur Verbindung mit dem GoogleCalender benötigt werden, befinden sich hier.
 
-**reposiotry** :  Zur verwaltung der Entitäten werden Repositorys benötigt. Diese befindne sich in diesem Package. Die Bennenung hierbei lautet <Entität>Repository.
+**reposiotry** :  Zur verwaltung der Entitäten werden Repositorys benötigt. Diese befindne sich in diesem Package. Die Bennenung hierbei lautet _entität_Repository.
 
 **view** : Hier befinden sich alle Views die der Nutzer besuchen kann. Ebenfalls enthalten sind View-Interfaces. Die Interfaces enden auf "View" und die dazu gehörigen Implementierungen enden auf "Impl". Außnahme hierbei ist die Klasse "LoginScreen". Die Views selber können auf die zugewiesenen Controller direkt zugreifen. Umgekehrt greifen die Controller nur auf die Interfaces zu.
 
