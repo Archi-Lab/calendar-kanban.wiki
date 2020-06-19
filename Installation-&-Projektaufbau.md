@@ -21,7 +21,7 @@ Der Rest des Package besteht aus weiteren Packages. Nachstehend eine Auflistung 
 
 **component** : Hier befinden sich GUI-Komponenten, welche Vaadin selber nicht anbietet.
 
-**controller** : In diesem Bereich sind die Controller zu den Hauptviews zu finden. Zum leichteren Zuordnen ist die Bennenung eines Controllers wie folgt <Viewname>Controller.
+**controller** : In diesem Bereich sind die Controller zu den Hauptviews zu finden. Zum leichteren Zuordnen ist die Bennenung eines Controllers wie folgt <viewname>Controller.
 
 **entity** : Enitäten die das Projekt nutzt, befinden sich im diesem Package.
 
