@@ -12,7 +12,7 @@ Im Bild zu sehen ist eine Erstellung eines einfachen Button-Elements. Diesem wir
 
 ### Backend
 Als Backend wurde Spring Boot verwendet, welches ebendfalls auf Java basiert. Spring zeichnet sich dadurch aus, das es einen schnellen und einfachen Start ermöglicht. Ebenfalls ist es durch Spring einfacher einen Server mit einer Datebank lokal laufen zu lassen. Hierduch muss nicht extra noch eine Datenbank-Software auf dem Host laufen. Außerdem ermöglich es auch die Simple verwendung von Vaadin und benötigt auch hier kein seperaten Webapplikationsever.<br>
-Bei der Datenbankverwaltung wurde sich für eine File-Datenbank entschieden, weil sich bei einem Multiuser-betrieb sonst zu viele Daten ansammeln könnten und somit der Arbeitsspeicher, bei der Wahl einer Memory-Datenbank, voll laufen würde.
+Bei der Datenbankverwaltung wurde sich für eine File-Datenbank entschieden, weil bei einem Muliuser-Betrieb die Wahrscheinlichkeit das eine Memory-Datenbank ausreicht, sehr gering ist.
 
 Seit Spring 4.3 ist es möglich eine Konstruktor-Injection durchzuführen. Dies ist jedoch nur möglich bei Klassen, in denen sich nur ein einziger Konsturkor befindet. Bei allen GUI-Views ist dies der Fall, daher befinden sich an den Variablen nicht die @Autowired-Anotation sondern der entsprechende Parameter im Konsturktor.
 
